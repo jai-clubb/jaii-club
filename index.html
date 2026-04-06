@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Creator Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --bg-color: #0f0f11;
+            --text-color: #e0e0e0;
+            --accent-color: #ff3b3b;
+            --card-bg: #1a1a1d;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* ===== TOP BANNER FIXED ===== */
+        .top-banner {
+            width: 100%;
+            background-color: #000;
+            text-align: center;
+            border-bottom: 2px solid var(--accent-color);
+            padding: 10px 10px 25px;
+            margin-bottom: 40px;
+        }
+
+        .top-banner a {
+            display: block;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .top-banner img {
+            width: 100%;
+            height: auto;              /* FIX */
+            max-height: none;          /* FIX */
+            object-fit: contain;       /* FIX */
+            display: block;
+            border-radius: 8px;
+            transition: opacity 0.3s ease;
+        }
+
+        .top-banner img:hover {
+            opacity: 0.85;
+        }
+
+        .click-hint {
+            margin-top: 15px;
+            font-size: 1rem;
+            color: var(--accent-color);
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* ===== NAVBAR ===== */
+        header {
+            background-color: rgba(15, 15, 17, 0.95);
+            backdrop-filter: blur(5px);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+            border-bottom: 1px solid #2a2a2d;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        /* ===== SECTIONS ===== */
+        section {
+            min-height: 80vh;
+            padding: 80px 20px 40px;
+            scroll-margin-top: 60px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid #2a2a2d;
+        }
+
+        h1, h2 {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        #home {
+            text-align: center;
+            min-height: auto;
+            padding-top: 40px;
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero-subtitle {
+            color: #888;
+            margin-bottom: 30px;
+        }
+
+        /* ===== GRID ===== */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1000px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #333;
+        }
+
+        /* ===== FORM ===== */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        input, textarea {
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #444;
+            background: #222;
+            color: #fff;
+        }
+
+        button {
+            padding: 15px;
+            background-color: var(--accent-color);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #d32f2f;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #000;
+            font-size: 0.8rem;
+        }
+
+        /* ===== MOBILE FIX ===== */
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 15px;
+                padding: 0 10px;
+            }
+
+            nav a {
+                font-size: 0.8rem;
+            }
+
+            .hero-title {
+                font-size: 1.8rem;
+            }
+
+            section {
+                padding: 60px 15px 40px;
+            }
+
+            .top-banner {
+                margin-bottom: 25px;
+                padding: 10px;
+            }
+
+            .top-banner img {
+                height: auto;
+                max-height: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-banner">
+        <a href="https://www.jaiclub40.com/#/register?invitationCode=38387900010" target="_blank">
+            <img src="images/1.jpeg" alt="Banner Image">
+        </a>
+        <p class="click-hint">☝️ Click the image above to watch the latest video!</p>
+    </div>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#content">My Content</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h1 class="hero-title">Tech & Creation Hub</h1>
+        <p class="hero-subtitle">Exploring Gadgets, SEO, & Digital Content</p>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="card" style="max-width: 800px;">
+            <p>Hello! I'm a content creator passionate about technology, SEO, and creative visuals.</p>
+        </div>
+    </section>
+
+    <section id="content">
+        <h2>Recent Content</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Smartphone Reviews</h3>
+                <p>Latest 5G phones analysis.</p>
+            </div>
+            <div class="card">
+                <h3>SEO Tips</h3>
+                <p>Website growth strategies.</p>
+            </div>
+            <div class="card">
+                <h3>Creative Design</h3>
+                <p>Modern visual content ideas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 My Creator Portfolio</p>
+    </footer>
+
+</body>
+</html>
